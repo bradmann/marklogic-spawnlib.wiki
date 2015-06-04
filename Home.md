@@ -4,8 +4,7 @@ Spawnlib is an xquery library that provides CoRB-like functionality in pure XQue
 
 Here's a "hello world" spawnlib job that can be run from qconsole:
 
-`
-    xquery version "1.0-ml";
+`    xquery version "1.0-ml";
     import module namespace spawnlib = "http://marklogic.com/spawnlib" at "/spawn/lib/spawnlib.xqy";
 
     let $uris-query := '
