@@ -25,7 +25,7 @@ Here's a "hello world" spawnlib job that can be run from qconsole:
       <appserver>spawnlib</appserver> <!-- Change this to the name of your appserver -->
       <authentication>
       <username>admin</username>
-      <password>ML1234</password>
+      <password>yourpassword</password>
       </authentication>
       <result>true</result> <!-- This just means wait until the URIs query is complete before returning, otherwise the call below returns immediately -->
       </options>
