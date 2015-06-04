@@ -4,7 +4,8 @@ Spawnlib is an xquery library that provides CoRB-like functionality in pure XQue
 
 Here's a "hello world" spawnlib job that can be run from qconsole:
 
-`    xquery version "1.0-ml";
+    
+    xquery version "1.0-ml";
     import module namespace spawnlib = "http://marklogic.com/spawnlib" at "/spawn/lib/spawnlib.xqy";
 
     let $uris-query := '
@@ -29,4 +30,4 @@ Here's a "hello world" spawnlib job that can be run from qconsole:
       <result>true</result> <!-- This just means wait until the URIs query is complete before returning, otherwise the call below returns immediately -->
       </options>
 
-    return spawnlib:corb($uris-query, $xform-query, $options) (: The return value from this is a job ID (useless atm) and the http response from each of the nodes in your cluster :)`
+    return spawnlib:corb($uris-query, $xform-query, $options) (: The return value from this is a job ID (useless atm) and the http response from each of the nodes in your cluster :)
